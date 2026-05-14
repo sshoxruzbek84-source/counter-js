@@ -1,0 +1,15 @@
+body {
+  
+    text-align: center;
+    background-image:url(/ocean.jpg) ;
+    background-repeat: no-repeat;
+    
+}
+button {
+    
+    align-items: center;
+    gap: 10px;
+    background-color: brown;
+    padding: 10px;
+    border-radius: 10px;
+}
